@@ -1,0 +1,29 @@
+{
+    "name": "video-processing-worker",
+    "version": "1.0.0",
+    "description": "Worker process for video sensitivity analysis using Gemini AI",
+    "main": "processor.js",
+    "type": "module",
+    "scripts": {
+        "start": "node processor.js",
+        "dev": "nodemon processor.js"
+    },
+    "keywords": [
+        "video",
+        "ai",
+        "gemini",
+        "processing"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "@google/generative-ai": "^0.24.1",
+        "dotenv": "^16.3.1",
+        "fluent-ffmpeg": "^2.1.2",
+        "mongoose": "^8.0.3",
+        "socket.io-client": "^4.6.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.2"
+    }
+}
