@@ -178,7 +178,7 @@ PORT=5000
 NODE_ENV=development
 MONGODB_URI=mongodb://localhost:27017/video-processing
 JWT_SECRET=your-super-secret-jwt-key
-GEMINI_API_KEY=your-gemini-api-key
+GEMINI_API_KEY=your-gemini-api-key  # e.g., AIzaSyDFxbFu6g61QXs6qRi85qxmxoe0pq3CAC4
 MAX_FILE_SIZE=524288000
 WORKER_POLL_INTERVAL=5000
 ```
