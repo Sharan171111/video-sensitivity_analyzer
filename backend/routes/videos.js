@@ -60,7 +60,12 @@ router.get('/', authenticate, async (req, res) => {
         const { status, classification, search } = req.query;
 
         // Build query
-        const query = { userId: req.userId };
+        const query = {};
+
+        // If not admin, restrict to own videos
+        if (req.user.role !== 'admin') {
+            query.userId = req.userId;
+        }
 
         if (status) {
             query.status = status;
